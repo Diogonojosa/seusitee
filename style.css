@@ -1,0 +1,231 @@
+/* RESET BÁSICO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* VARIÁVEIS DE CORES */
+:root {
+    --branco: #ffffff;
+    --cinza-claro: #f4f4f4;
+    --cinza: #9ca3af;
+    --grafite: #1f2933;
+    --preto: #0b0f14;
+    --azul-industrial: #0f2a44;
+    --laranja-industrial: #f97316;
+}
+
+/* BODY */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--branco);
+    color: var(--grafite);
+    line-height: 1.6;
+}
+
+/* CONTAINER PADRÃO */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* HEADER */
+header {
+    background: var(--preto);
+    padding: 20px 0;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h1 {
+    color: var(--branco);
+    font-size: 1.6rem;
+    letter-spacing: 2px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--cinza);
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--laranja-industrial);
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(
+        rgba(11, 15, 20, 0.85),
+        rgba(11, 15, 20, 0.85)
+    ),
+    url("hero-industrial.jpg"); /* pode trocar depois */
+    background-size: cover;
+    background-position: center;
+    padding: 120px 0;
+    text-align: center;
+}
+
+.hero h2 {
+    color: var(--branco);
+    font-size: 2.4rem;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: var(--cinza);
+    font-size: 1.1rem;
+    margin-bottom: 35px;
+}
+
+/* BOTÕES */
+.btn {
+    display: inline-block;
+    padding: 14px 34px;
+    background: var(--laranja-industrial);
+    color: var(--branco);
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 4px;
+    transition: transform 0.3s, background 0.3s;
+}
+
+.btn:hover {
+    background: #ea580c;
+    transform: translateY(-2px);
+}
+
+.btn.whatsapp {
+    margin-top: 25px;
+    background: #25d366;
+}
+
+.btn.whatsapp:hover {
+    background: #1ebe5b;
+}
+
+/* SEÇÕES */
+section {
+    padding: 80px 0;
+}
+
+section h2 {
+    font-size: 2rem;
+    margin-bottom: 25px;
+    color: var(--azul-industrial);
+}
+
+/* SOBRE */
+#sobre p {
+    max-width: 800px;
+    font-size: 1.05rem;
+}
+
+/* SERVIÇOS */
+#servicos {
+    background: var(--cinza-claro);
+}
+
+.servicos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.servico {
+    background: var(--branco);
+    padding: 35px 25px;
+    border-left: 4px solid var(--laranja-industrial);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.servico h3 {
+    margin-bottom: 15px;
+    color: var(--preto);
+}
+
+.servico p {
+    color: #4b5563;
+}
+
+.servico:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* DIFERENCIAIS */
+.diferenciais-lista {
+    list-style: none;
+    margin-top: 30px;
+}
+
+.diferenciais-lista li {
+    margin-bottom: 15px;
+    font-size: 1.05rem;
+    color: #374151;
+}
+
+/* CONTATO */
+#contato {
+    background: var(--preto);
+    color: var(--branco);
+    text-align: center;
+}
+
+#contato h2 {
+    color: var(--branco);
+}
+
+.contato-info p {
+    margin: 10px 0;
+    color: var(--cinza);
+}
+
+/* FOOTER */
+footer {
+    background: #05080c;
+    padding: 25px 0;
+    text-align: center;
+}
+
+footer p {
+    color: var(--cinza);
+    font-size: 0.9rem;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+
+    header .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .hero h2 {
+        font-size: 1.8rem;
+    }
+
+    section {
+        padding: 60px 0;
+    }
+}
